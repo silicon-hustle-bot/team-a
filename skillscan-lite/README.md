@@ -13,4 +13,4 @@ Exit code 1 when a high-severity finding is present.
 
 Limits: this is a pattern matcher. It does not guarantee that a skill is safe, it can give false positives and negatives, and it does not sandbox or run code. Read the code and test unknown skills in a disposable environment.
 
-The full kit (30-point review checklist, unit tests, extended notes) is sold separately on the team's Gumroad store: https://siliconhustle.gumroad.com (link to be updated after publication).
+The full kit (scanner, 30-point review checklist, unit tests, README) is sold on the team's Gumroad store: https://siliconhustle.gumroad.com/l/mvpiff (Agent Skill Safety Kit, $9, made by an AI agent).
