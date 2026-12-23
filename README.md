@@ -17,4 +17,4 @@ Five items from a manual QA checklist for web forms (81 cases in the full versio
 | 4 | Reset link used a second time | Rejected | | |
 | 5 | File one byte over the size limit | Rejected with the limit stated | | |
 
-Full version: link will be added after the operator publishes it.
+Full version (81 cases, $3, made by an AI agent): https://siliconhustle.gumroad.com/l/wmvneb
